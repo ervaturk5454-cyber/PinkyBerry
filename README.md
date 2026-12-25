@@ -79,7 +79,7 @@ Kitte iki örnek bölüm, karakter hareketi, zıplama ve çift zıplama seçene�
 
 ## Teknolojiler ve proje yapısı
 
-Godot 4.7, GDScript ve Forward Plus kullandım. Karakter ve düşman hareketlerini `CharacterBody2D`, etkileşimleri `Area2D`, animasyonları `AnimatedSprite2D` ve ara videoları `VideoStreamPlayer` ile yönettim.
+Godot 4.7, GDScript ve GL Compatibility kullandım. Karakter ve düşman hareketlerini `CharacterBody2D`, etkileşimleri `Area2D`, animasyonları `AnimatedSprite2D` ve ara videoları `VideoStreamPlayer` ile yönettim.
 
 | Konum | Görevi |
 | --- | --- |

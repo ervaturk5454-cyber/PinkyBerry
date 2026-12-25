@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Boss.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boss"]
+size = Vector2(72, 86)
+
+[node name="Boss" type="CharacterBody2D" groups=["Traps"]]
+collision_layer = 2
+script = ExtResource("1")
+speed = 80.0
+patrol_distance = 120.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -45)
+scale = Vector2(0.36, 0.36)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -43)
+shape = SubResource("RectangleShape2D_boss")
+
+[node name="LedgeCheck" type="RayCast2D" parent="."]
+position = Vector2(44, -8)
+target_position = Vector2(0, 28)

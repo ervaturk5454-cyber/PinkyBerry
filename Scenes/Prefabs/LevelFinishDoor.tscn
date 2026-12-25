@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cyti38f0lagf2"]
+
+[ext_resource type="Script" uid="uid://dlsrb11rgmv50" path="res://Scripts/LevelFinishDoor.gd" id="1_bto8y"]
+[ext_resource type="Texture2D" uid="uid://jaegp53ccc7w" path="res://Assets/Spritesheet/platformPack_tilesheet.PNG" id="2_ahmow"]
+[ext_resource type="VideoStream" path="res://Assets/Video/BerryBasari.ogv" id="3_success"]
+[ext_resource type="VideoStream" path="res://Assets/Video/BerryTekrar.ogv" id="4_retry"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34g1n"]
+size = Vector2(66, 80)
+
+[node name="LevelFinishDoor" type="Area2D" unique_id=1592867088]
+scale = Vector2(0.99564135, 1)
+script = ExtResource("1_bto8y")
+ending_video = ExtResource("3_success")
+retry_video = ExtResource("4_retry")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1592047928]
+position = Vector2(0, -17.000002)
+scale = Vector2(1.0315487, 1.0315487)
+texture = ExtResource("2_ahmow")
+region_enabled = true
+region_rect = Rect2(512.4472, 319.62036, 64, 129)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=110442384]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_34g1n")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
